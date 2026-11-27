@@ -15,14 +15,17 @@
 
 ## Props
 
-| 参数 | 说明 | 类型 | 默认值 |
-| --- | --- | --- | --- |
-| `visible` | 是否显示 | `boolean` | `false` |
-| `bg` | 遮罩背景色 | `string` | `"transparent"` |
-| `dotColor` | 圆点颜色 | `string` | `"#1a171b"` |
-| `dotSize` | 圆点尺寸 | `string` | `"8px"` |
-| `dotGap` | 圆点间距 | `string` | `"4px"` |
-| `amplitude` | 弹跳幅度 | `string` | `"15px"` |
+| 参数        | 说明               | 类型      | 默认值          |
+| ----------- | ------------------ | --------- | --------------- |
+| `visible`   | 是否显示           | `boolean` | `false`         |
+| `bg`        | 遮罩背景色         | `string`  | `"transparent"` |
+| `dotColor`  | 圆点颜色           | `string`  | `"#1a171b"`     |
+| `dotSize`   | 圆点尺寸           | `string`  | `"8px"`         |
+| `dotGap`    | 圆点间距           | `string`  | `"4px"`         |
+| `amplitude` | 弹跳幅度           | `string`  | `"15px"`        |
+| `count`     | dot数量            | `number`  | `3`             |
+| `duration`  | 动画时长(单位：ms) | `number`  | `"1000"`        |
+| ·`delay`    | 动画延迟(单位：ms) | `number`  | `"200"`         |
 
 ## 说明
 
