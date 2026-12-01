@@ -1,7 +1,7 @@
-import { defineConfig } from "vitepress";
-import { fileURLToPath, URL } from "node:url";
+import { defineConfig } from "vitepress"
+import { fileURLToPath, URL } from "node:url"
 
-const base = process.env.VITEPRESS_BASE || "/rox-v/";
+const base = process.env.VITEPRESS_BASE || "/rox-v/"
 
 export default defineConfig({
     title: "RoxV 组件库",
@@ -43,6 +43,8 @@ export default defineConfig({
                     { text: "MasonryWall 瀑布流", link: "/components/masonry-wall" },
                     { text: "XIcon 关闭图标", link: "/components/x-icon" },
                     { text: "ToTopIcon 回到顶部", link: "/components/to-top-icon" },
+                    { text: "CirclePlus 圆形加号", link: "/components/circle-plus" },
+                    { text: "ScrollingParallax 滚动视差", link: "/components/scrolling-parallax" },
                 ],
             },
             {
@@ -86,4 +88,4 @@ export default defineConfig({
             noExternal: [/@a-drowned-fish\/rox-v/, /fish-helper/, /@punish\/masonry-wall/, "@punish/slider-captcha"],
         },
     },
-});
+})
