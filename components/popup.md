@@ -25,6 +25,8 @@
 | `zIndex`                            | 层级               | `number \| string`                                   | `999`              |
 | `containerClass`                    | 遮罩容器类名       | `string`                                             | `""`               |
 | `contentClass`                      | 内容容器类名       | `string`                                             | `""`               |
+| `forbiddenScroll`                   | 禁止页面滚动       | `boolean`                                            | `false`            |
+| `overflowVisible`                   | 超出容器是否显示   | `boolean`                                            | `false`            |
 
 ## 事件
 
