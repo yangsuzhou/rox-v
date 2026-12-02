@@ -22,53 +22,6 @@
 
 </details>
 
-如果不使用 Tailwind，等价写法如下：
-
-```vue
-<template>
-    <section class="card">
-        <section class="action">
-            <CirclePlus :size="48" color="#646cff" :duration="400" />
-        </section>
-    </section>
-</template>
-
-<style scoped>
-.card {
-    padding: 16px;
-    border-radius: 12px;
-    background: #f8f9fb;
-}
-
-.action {
-    transition:
-        opacity 0.3s,
-        transform 0.3s;
-    will-change: opacity, transform;
-    opacity: 0;
-}
-
-.card:hover .action {
-    opacity: 1;
-    transform: rotate(180deg);
-}
-</style>
-```
-
-使用 Tailwind + `group` 时的写法（对应 `group-hover/card:opacity-100 group-hover/card:rotate-180`）：
-
-```vue
-<template>
-    <section class="group/card">
-        <section
-            class="opacity-0 transition-[opacity,transform] duration-300 will-change-[opacity,transform] group-hover/card:rotate-180 group-hover/card:opacity-100"
-        >
-            <CirclePlus :size="48" color="#646cff" :duration="400" />
-        </section>
-    </section>
-</template>
-```
-
 ## Props
 
 | 参数           | 说明                                        | 类型               | 默认值      |
