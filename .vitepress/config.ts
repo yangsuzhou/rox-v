@@ -45,6 +45,7 @@ export default defineConfig({
                     { text: "ToTopIcon 回到顶部", link: "/components/to-top-icon" },
                     { text: "CirclePlus 圆形加号", link: "/components/circle-plus" },
                     { text: "ScrollingParallax 滚动视差", link: "/components/scrolling-parallax" },
+                    { text: "SlotMachineNum 数字老虎机", link: "/components/slot-machine-num" },
                 ],
             },
             {
@@ -65,6 +66,7 @@ export default defineConfig({
                     { text: "useScrollIntoElement (推荐)", link: "/hooks/use-scroll-into-element" },
                     { text: "useHorizontal", link: "/hooks/use-horizontal" },
                     { text: "useDocumentVisibility", link: "/hooks/use-document-visibility" },
+                    { text: "useClient", link: "/hooks/use-client" },
                 ],
             },
             {
