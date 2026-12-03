@@ -32,6 +32,8 @@ export default defineConfig({
                     { text: "CountDown 倒计时", link: "/components/count-down" },
                     { text: "Panel 面板", link: "/components/panel" },
                     { text: "Collapse 折叠面板", link: "/components/collapse" },
+                    { text: "Dropdown 下拉层", link: "/components/dropdown" },
+                    { text: "TriggerDown 下展触发器", link: "/components/trigger-down" },
                     { text: "Loading 加载", link: "/components/loading" },
                     { text: "Toast 轻提示", link: "/components/toast" },
                     // { text: "DropMenu 下拉菜单", link: "/components/dropmenu" },
