@@ -31,10 +31,6 @@
 | --------- | ------------ |
 | `default` | 被切换的内容 |
 
-## 说明
-
-动画基于 Web Animations API 实现：第一段 `opacity 1 → 0`、`transform 0 → offset`；第二段 `opacity 0 → 1`、`transform offset → 0`，两段之间由 `delay` 控制间隔。仅当 `changeBy` 发生变化时才播放，首次挂载不触发。
-
 ## 完整示例
 
 ```vue

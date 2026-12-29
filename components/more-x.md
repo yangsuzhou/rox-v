@@ -34,10 +34,6 @@
 <MoreX v-model="expanded" />
 ```
 
-## 说明
-
-动画由 `transform` 与 `opacity` 过渡驱动，并开启 `will-change` 与 `backface-visibility` 优化，保证切换流畅。
-
 ## 完整示例
 
 ```vue
