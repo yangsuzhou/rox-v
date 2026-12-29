@@ -20,6 +20,7 @@ export default defineConfig({
                 text: "组件",
                 items: [
                     { text: "Button 按钮", link: "/components/button" },
+                    { text: "V2Button 按钮（V2）", link: "/components/v2-button" },
                     { text: "Input 输入框", link: "/components/input" },
                     { text: "InputOtp 验证码输入框", link: "/components/input-otp" },
                     { text: "Popup 弹窗", link: "/components/popup" },
@@ -35,6 +36,7 @@ export default defineConfig({
                     { text: "Dropdown 下拉层", link: "/components/dropdown" },
                     { text: "TriggerDown 下展触发器", link: "/components/trigger-down" },
                     { text: "Loading 加载", link: "/components/loading" },
+                    { text: "Spin 加载容器", link: "/components/spin" },
                     { text: "Toast 轻提示", link: "/components/toast" },
                     // { text: "DropMenu 下拉菜单", link: "/components/dropmenu" },
                     { text: "FrameSlide 相框滑块", link: "/components/frame-slide" },
@@ -48,6 +50,11 @@ export default defineConfig({
                     { text: "CirclePlus 圆形加号", link: "/components/circle-plus" },
                     { text: "ScrollingParallax 滚动视差", link: "/components/scrolling-parallax" },
                     { text: "SlotMachineNum 数字老虎机", link: "/components/slot-machine-num" },
+                    { text: "MaskBox 遮罩容器", link: "/components/mask-box" },
+                    { text: "MoreX 汉堡/关闭切换", link: "/components/more-x" },
+                    { text: "SlideToggle 内容切换", link: "/components/slide-toggle" },
+                    { text: "Tooltip 文字提示", link: "/components/tooltip" },
+                    { text: "WeirdScroll 拖拽翻页", link: "/components/weird-scroll" },
                 ],
             },
             {

@@ -61,19 +61,19 @@
 
 ## 参数说明
 
-| 参数             | 类型                             | 默认值                   | 说明                                                                         |
-| ---------------- | -------------------------------- | ------------------------ | ---------------------------------------------------------------------------- |
-| `duration`       | `number`                         | `300`                    | 动画时长（毫秒）                                                             |
-| `delay`          | `number`                         | `300`                    | 进入视口后延迟多久开始动画（毫秒）                                           |
-| `x`              | `number`                         | `0`                      | X 轴起始位移（像素），负值表示从左侧进入                                     |
-| `y`              | `number`                         | `100`                    | Y 轴起始位移（像素），负值表示从上方进入                                     |
-| `z`              | `number`                         | `0`                      | Z 轴起始位移（像素），用于 3D 效果                                           |
-| `ease`           | `string`                         | `'ease-in'`              | CSS 缓动函数，支持 `ease`、`ease-in`、`ease-out`、`ease-in-out`、`linear` 等 |
-| `startOpacity`   | `number`                         | `0`                      | 动画起始透明度（0-1）                                                        |
-| `endOpacity`     | `number`                         | `1`                      | 动画结束透明度（0-1）                                                        |
-| `withMedia`      | `boolean`                        | `false`                  | (慎用) 元素内部是否存在媒体资源 ，默认 `false`                               |
-| `mediaTimeout`   | `number`                         | `10000`                  | 媒体资源加载超时时间（毫秒），默认 10000ms                                   |
-| `observeOptions` | `UseIntersectionObserverOptions` | `{ rootMargin: '-2px' }` | 配置项                                                                       |
+| 参数             | 类型                             | 默认值                                 | 说明                                                                         |
+| ---------------- | -------------------------------- | -------------------------------------- | ---------------------------------------------------------------------------- |
+| `duration`       | `number`                         | `1000`                                 | 动画时长（毫秒）                                                             |
+| `delay`          | `number`                         | `300`                                  | 进入视口后延迟多久开始动画（毫秒）                                           |
+| `x`              | `number`                         | `0`                                    | X 轴起始位移（像素），负值表示从左侧进入                                     |
+| `y`              | `number`                         | `100`                                  | Y 轴起始位移（像素），负值表示从上方进入                                     |
+| `z`              | `number`                         | `0`                                    | Z 轴起始位移（像素），用于 3D 效果                                           |
+| `ease`           | `string`                         | `cubic-bezier(0.26, 0.67, 0.48, 0.91)` | CSS 缓动函数，支持 `ease`、`ease-in`、`ease-out`、`ease-in-out`、`linear` 等 |
+| `startOpacity`   | `number`                         | `0`                                    | 动画起始透明度（0-1）                                                        |
+| `endOpacity`     | `number`                         | `1`                                    | 动画结束透明度（0-1）                                                        |
+| `withMedia`      | `boolean`                        | `false`                                | (慎用) 元素内部是否存在媒体资源 ，默认 `false`                               |
+| `mediaTimeout`   | `number`                         | `10000`                                | 媒体资源加载超时时间（毫秒），默认 10000ms                                   |
+| `observeOptions` | `UseIntersectionObserverOptions` | `{ rootMargin: '-2px' }`               | 配置项                                                                       |
 
 #### withMedia为true时的注意事项
 
