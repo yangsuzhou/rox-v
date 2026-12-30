@@ -55,6 +55,8 @@ export default defineConfig({
                     { text: "SlideToggle 内容切换", link: "/components/slide-toggle" },
                     { text: "Tooltip 文字提示", link: "/components/tooltip" },
                     { text: "WeirdScroll 拖拽翻页", link: "/components/weird-scroll" },
+                    { text: "V2WeirdScroll 拖拽翻页（V2）", link: "/components/v2-weird-scroll" },
+                    { text: "Copy 复制", link: "/components/copy" },
                 ],
             },
             {
